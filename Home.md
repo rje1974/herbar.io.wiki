@@ -1,0 +1,2 @@
+Bienvenidos a la wiki de herbar.io!
+Nos es muy importante el feedback de los que estén usando el proyecto. Así que por favor les pedimos que nos comenten lo que crean que debemos mejorar o cambiar del proyecto.
